@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Learn Express",
+    "description": "Study Express routing",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Build Todo App ",
+    "description": "Complete assignment",
+    "completed": true
+  },
+  {
+    "id": 1784998734984,
+    "title": "Learn React ",
+    "description": "Practice Components ",
+    "completed": true
+  },
+  {
+    "id": 1785018589985,
+    "title": "Interview",
+    "description": "Interview on 25th july",
+    "completed": true
+  }
+]
